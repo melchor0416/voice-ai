@@ -1,0 +1,12 @@
+# Railway config for the FastAPI backend (monorepo: set Root Directory = backend).
+# In the service Settings, set "Railway Config File" to: /backend/railway.toml
+
+[build]
+builder = "RAILPACK"
+
+[deploy]
+startCommand = "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+# /health returns 200 even when DB/Redis are degraded (see app/api/health.py).
+healthcheckPath = "/health"
+healthcheckTimeout = 300
+restartPolicyType = "ON_FAILURE"

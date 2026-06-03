@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Env & secrets
+.env
+.env.local
+backend/.env
+backend/.env.production
+dashboard/.env.local
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# Node (dashboard)
+dashboard/node_modules/
+dashboard/.next/
+dashboard/.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Docker
+redis_data/
