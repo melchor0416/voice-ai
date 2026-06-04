@@ -1,0 +1,221 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-bg text-text antialiased;
+}
+
+.live-dot {
+  @apply inline-block h-1.5 w-1.5 rounded-full bg-green;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* Cards & surfaces (voice_ai_architecture_v2.html) */
+.card {
+  @apply rounded-[10px] border border-white/[0.08] bg-bg2 p-4 transition-colors;
+}
+
+.card:hover {
+  @apply border-white/[0.12];
+}
+
+.card-accent {
+  @apply border-amber/30;
+}
+
+.metric-box {
+  @apply flex flex-col items-center justify-center rounded-md bg-bg4 px-3 py-2.5 text-center;
+}
+
+.metric-row {
+  @apply mb-5 flex flex-wrap items-center justify-center gap-2;
+}
+
+.metric-box .metric-val {
+  @apply text-xl font-bold leading-none tracking-tight;
+}
+
+.metric-box .metric-lbl {
+  @apply mt-1.5 text-[9px] font-medium uppercase tracking-[0.07em] text-text3;
+}
+
+.metric-progress {
+  @apply mt-2 h-[3px] w-full overflow-hidden rounded-sm bg-bg3;
+}
+
+.metric-progress > span {
+  @apply block h-full rounded-sm transition-all duration-500;
+}
+
+/* Sidebar navigation */
+.nav-item {
+  @apply block border-l-2 border-transparent px-4 py-2.5 text-[13px] text-text2 transition hover:bg-white/[0.03] hover:text-text;
+}
+
+.nav-item-active {
+  @apply border-amber bg-amber/10 font-medium text-amber;
+}
+
+.nav-section {
+  @apply px-4 pb-1.5 pt-3.5 text-[10px] font-bold uppercase tracking-[0.1em] text-text3;
+}
+
+/* Top bar chips */
+.kchip {
+  @apply rounded-full border px-2.5 py-0.5 text-[10px] font-semibold whitespace-nowrap;
+}
+
+.kchip-amber {
+  @apply border-amber/30 bg-amber/10 text-amber;
+}
+
+.kchip-green {
+  @apply border-green/30 bg-green/10 text-green;
+}
+
+.kchip-blue {
+  @apply border-blue/30 bg-blue/10 text-blue;
+}
+
+/* Badges */
+.badge {
+  @apply inline-block rounded-full border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wide;
+}
+
+.badge-green {
+  @apply border-green/30 bg-green/10 text-green;
+}
+
+.badge-amber {
+  @apply border-amber/30 bg-amber/10 text-amber;
+}
+
+.badge-red {
+  @apply border-red/30 bg-red/10 text-red;
+}
+
+.badge-blue {
+  @apply border-blue/30 bg-blue/10 text-blue;
+}
+
+.badge-purple {
+  @apply border-purple/30 bg-purple/10 text-purple;
+}
+
+/* Payer / IVR chips */
+.ivr-chip {
+  @apply inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[9px] font-semibold;
+}
+
+.ivr-chip-green {
+  @apply border-green/30 bg-green/10 text-green;
+}
+
+.ivr-chip-amber {
+  @apply border-amber/30 bg-amber/10 text-amber;
+}
+
+.ivr-chip-red {
+  @apply border-red/30 bg-red/10 text-red;
+}
+
+.transcript {
+  @apply max-h-32 overflow-y-auto rounded-md border border-white/[0.06] bg-[#080a0e] p-3 font-mono text-[10px] leading-relaxed text-text2;
+}
+
+/* Top bar */
+.topbar {
+  @apply border-b border-white/10 bg-bg4 px-6 py-2 md:py-5;
+}
+
+.topbar-inner {
+  @apply mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-4 md:gap-8;
+}
+
+.topbar-brand {
+  @apply text-base font-semibold tracking-tight text-text md:text-lg;
+}
+
+.topbar-sub {
+  @apply text-[11px] text-text3 md:text-xs;
+}
+
+.topbar-stat {
+  @apply flex items-center gap-2 text-xs font-semibold tabular-nums md:text-sm;
+}
+
+.topbar-stat-sm {
+  @apply text-xs font-medium text-text3 md:text-sm;
+}
+
+/* Page chrome */
+.page-header {
+  @apply mb-6 flex w-full flex-wrap items-start justify-between gap-4;
+}
+
+.page-header-text {
+  @apply min-w-0 flex-1 text-left;
+}
+
+.page-header-action {
+  @apply shrink-0 self-center;
+}
+
+.page-title {
+  @apply text-xl font-semibold tracking-tight text-text md:text-2xl;
+}
+
+.page-desc {
+  @apply mt-1.5 max-w-2xl text-sm text-text2;
+}
+
+.poll-badge {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-green/30 bg-green/10 px-3 py-1.5 font-semibold text-green;
+}
+
+.slabel {
+  @apply mb-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-text2;
+}
+
+.note {
+  @apply mb-4 rounded-md border-l-[3px] px-3 py-2 text-[11.5px] leading-relaxed;
+}
+
+.note-blue {
+  @apply border-blue bg-blue/10 text-blue/90;
+}
+
+.note-amber {
+  @apply border-amber bg-amber/10 text-amber/90;
+}
+
+.empty-state {
+  @apply card flex flex-col items-center justify-center gap-2 py-12 text-center text-sm text-text2;
+}
+
+.data-table th {
+  @apply border-b border-white/10 py-2 pr-3 text-left text-[10px] font-semibold uppercase tracking-wide text-text3;
+}
+
+.data-table td {
+  @apply border-b border-white/[0.04] py-2.5 pr-3 align-top text-xs;
+}
+
+.data-table tbody tr:hover td {
+  @apply bg-bg3;
+}
